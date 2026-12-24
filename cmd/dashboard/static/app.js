@@ -323,7 +323,7 @@ function renderEvidence(container, classification) {
 const STAT_ROW = [
   { value: '~2.53M', label: 'events/sec, virtual engine', source: 'Stage 5' },
   { value: '3.06x', label: 'HTTP keep-alive vs. no-reuse throughput', source: 'Stage 2' },
-  { value: '8x', label: 'EWMA vs. Adaptive mean latency at Capacity=1', source: 'Stage 12' },
+  { value: '4.7x', label: 'EWMA vs. Adaptive mean latency at Capacity=1', source: 'Stage 12' },
   { value: '8/8 vs 0/8', label: 'seeds: EWMA vs. P2C committed-backlog separation', source: 'Stage 15' },
   { value: 'N=3/5/8', label: 'policy ranking generalizes across topology size', source: 'Stage 14' },
 ];

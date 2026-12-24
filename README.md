@@ -73,7 +73,7 @@ by the command-line interface.
 | HTTP connection reuse | **3.06× throughput** at concurrency 100 |
 | Routing strategies | **6 implemented algorithms** |
 | Execution engines | Deterministic virtual time and real HTTP |
-| Finite-capacity experiment | **8× mean latency difference** between EWMA and Adaptive |
+| Finite-capacity experiment | **4.7× mean latency difference** between EWMA and Adaptive (131.06 ms vs. 27.93 ms) |
 | Statistical confirmation | 12 independent seeds for the finite-capacity comparison |
 | Topology experiments | 3, 5, and 8 routing targets |
 | Release validation | Tests passed across **23 Go packages** |
@@ -524,7 +524,7 @@ Introducing finite target capacity changed the results substantially.
 | Experiment | Finding |
 |---|---|
 | Flat model | Adaptive never won outright on raw mean latency in the eight-program sweep |
-| Finite capacity, Capacity = 1 | EWMA mean latency reached approximately 8× Adaptive's |
+| Finite capacity, Capacity = 1 | EWMA mean latency reached about 4.7× Adaptive's (131.06 ms vs. 27.93 ms), and 8× its own flat-model figure |
 | Confirmation | 12 independent seeds |
 | Reported Cliff's delta | 1.000 |
 
@@ -586,7 +586,7 @@ congestion and committed work.
 | Virtual-time engine throughput | ~2.53M events/s | [Experiment](docs/StageArtifacts/Stage5.md) |
 | HTTP keep-alive throughput improvement | 3.06× | [Experiment](docs/StageArtifacts/Stage2.md) |
 | Keep-alive benchmark concurrency | 100 | [Experiment](docs/StageArtifacts/Stage2.md) |
-| EWMA vs. Adaptive mean latency | ~8× at Capacity = 1 | [Experiment](docs/StageArtifacts/Stage12.md) |
+| EWMA vs. Adaptive mean latency | ~4.7× at Capacity = 1 | [Experiment](docs/StageArtifacts/Stage12.md) |
 | P2C and EWMA backlog separation | 8/8 vs. 0/8 seeds | [Experiment](docs/StageArtifacts/Stage15.md) |
 | Topology sizes evaluated | 3, 5, 8 targets | [Experiment](docs/StageArtifacts/Stage14.md) |
 
